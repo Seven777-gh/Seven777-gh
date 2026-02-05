@@ -6,7 +6,6 @@ Chào mừng bạn đến với trang GitHub cá nhân của tôi!
 
 * 🏛 **Sinh viên:** Trường Đại học Bách khoa - Đại học Đà Nẵng (DUT).
 * 🏷 **Lớp:** 25KTMT1 (Kỹ thuật Máy tính).
-* 🆔 **MSV:** 106250005.
 * 📜 **Chứng chỉ ngoại ngữ:** VSTEP B1 (Score: 5.5).
 * 💻 **Đam mê:** Ngôn ngữ lập trình & Trí tuệ nhân tạo (AI).
 * 🌱 **Hiện đang tìm hiểu về:** C++, Python, và các thuật toán ứng dụng trong AI.
